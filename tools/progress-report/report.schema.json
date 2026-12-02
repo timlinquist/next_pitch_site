@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:next-pitch:progress-report:v2",
+  "title": "Next Pitch progress report v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "athlete",
+    "coach",
+    "period",
+    "subtitle",
+    "phase",
+    "velocity",
+    "gain",
+    "velocity_note",
+    "summary",
+    "plan_intro",
+    "warmup",
+    "measurement_schedule",
+    "priorities",
+    "plan",
+    "outcomes",
+    "highlights"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 2
+    },
+    "athlete": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "coach": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "period": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "subtitle": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "phase": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "velocity": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "gain": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "velocity_note": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "plan_intro": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "warmup": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "measurement_schedule": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "priorities": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "type": "string",
+          "maxLength": 12000
+        }
+      }
+    },
+    "plan": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": "string",
+          "maxLength": 12000
+        }
+      }
+    },
+    "outcomes": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "type": "string",
+          "maxLength": 12000
+        }
+      }
+    },
+    "highlights": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "title",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 12000
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 12000
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 12000
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<svg class="brand-svg" viewBox="0 0 520 56" xmlns="http://www.w3.org/2000/svg" aria-label="THE NEXT PITCH">
+            <line x1="0" y1="8" x2="520" y2="8" stroke="#6e8eb3" stroke-width="2"/>
+            <text x="260" y="38" text-anchor="middle" fill="#0e1c2f" font-size="28" font-weight="800" letter-spacing="7">THE NEXT PITCH</text>
+            <line x1="0" y1="48" x2="520" y2="48" stroke="#6e8eb3" stroke-width="2"/>
+          </svg>

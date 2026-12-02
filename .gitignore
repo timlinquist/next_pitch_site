@@ -28,3 +28,7 @@ frontend/.env.*
 .idea/
 *.swp
 *.swo
+# Private progress reports and athlete Drive destinations
+reports/
+templates/progress-reports/*
+!templates/progress-reports/_master/

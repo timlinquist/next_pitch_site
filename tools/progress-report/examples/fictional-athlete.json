@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "athlete": "Alex Example",
+  "coach": "Tim Linquist",
+  "period": "Initial two-month phase",
+  "subtitle": "Progress to date and the next phase of development.",
+  "phase": "Next 2–3 months",
+  "velocity": "50 → 54",
+  "gain": "+4 mph",
+  "velocity_note": "Fastball velocity increased by 4 mph during the initial phase.",
+  "summary": "Alex improved fastball velocity and delivery consistency. The next phase will focus on sprint speed, lower-body strength, and arm care.",
+  "highlights": [
+    {"label":"Delivery","title":"More consistent movement","text":"Alex repeats the delivery more consistently."},
+    {"label":"Arm care","title":"Improved score","text":"The Arm Care score increased during the initial phase."},
+    {"label":"Curveball","title":"More consistent break","text":"The adjusted grip produced more consistent break."}
+  ],
+  "priorities": [
+    ["Sprint speed","Below average","Capacity test"],
+    ["Broad jump distance","Below average","Capacity test"],
+    ["Ankle strength","Below average","Capacity test"],
+    ["Muscle mass percentage","Below average","Weight and muscle mass percentage via scale"]
+  ],
+  "measurement_schedule": "Complete a capacity test at baseline and monthly. Check weight and muscle mass percentage at the same intervals. Complete the Arm Care assessment at baseline and every two weeks.",
+  "plan_intro": "The next phase will focus on physical development and a consistent throwing routine.",
+  "plan": [
+    ["Arm Care Program","Follow the athlete’s prescribed weekly routine"],
+    ["Weight training routine","Follow the athlete’s prescribed lifting and plyometric program"],
+    ["Sprint work","Follow the athlete’s sprint prescription"],
+    ["Velocity Bats","Follow the athlete’s prescribed routine"],
+    ["Weighted ball routine","Follow the athlete’s prescribed routine"]
+  ],
+  "warmup": "Complete the prescribed warmup and throwing routine before each throwing session.",
+  "outcomes": [
+    ["Sprint speed","Improve sprint speed toward the average range","Capacity test at baseline and monthly"],
+    ["Broad jump distance","Increase jump distance","Capacity test at baseline and monthly"],
+    ["Ankle strength","Increase ankle strength","Capacity test at baseline and monthly"],
+    ["Muscle mass percentage","Increase muscle mass percentage","Scale check at baseline and monthly"],
+    ["Arm care","Increase the Arm Care score","Assessment at baseline and every two weeks"]
+  ]
+}
